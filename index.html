@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стажировки рядом</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="hero__badge">Каталог стажировок</p>
+      <h1>Найди, где можно пройти стажировку</h1>
+      <p class="hero__text">
+        Школы, банки, IT-компании, медицина и другие направления.
+        Выбери категорию и город, чтобы быстро найти подходящее место.
+      </p>
+    </section>
+
+    <section class="filters">
+      <label>
+        Категория
+        <select id="categoryFilter">
+          <option value="all">Все</option>
+        </select>
+      </label>
+      <label>
+        Город
+        <select id="cityFilter">
+          <option value="all">Все</option>
+        </select>
+      </label>
+      <label class="search">
+        Поиск
+        <input id="searchInput" type="text" placeholder="Например: Банк, Школа, IT">
+      </label>
+    </section>
+
+    <section>
+      <div class="results-head">
+        <h2>Доступные места</h2>
+        <p id="resultsCount">0 предложений</p>
+      </div>
+      <div id="internshipsList" class="cards"></div>
+      <p id="emptyState" class="empty hidden">По вашему запросу ничего не найдено.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
