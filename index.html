@@ -3,51 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Стажировки рядом</title>
+  <title>Кок Бору — Официальный сайт национального спорта Кыргызстана</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="page">
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">КОК БОРУ</a>
+        <ul class="nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="history.html">История</a></li>
+          <li><a href="rules.html">Правила</a></li>
+          <li><a href="teams.html">Команды</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
     <section class="hero">
-      <p class="hero__badge">Каталог стажировок</p>
-      <h1>Найди, где можно пройти стажировку</h1>
-      <p class="hero__text">
-        Школы, банки, IT-компании, медицина и другие направления.
-        Выбери категорию и город, чтобы быстро найти подходящее место.
-      </p>
-    </section>
-
-    <section class="filters">
-      <label>
-        Категория
-        <select id="categoryFilter">
-          <option value="all">Все</option>
-        </select>
-      </label>
-      <label>
-        Город
-        <select id="cityFilter">
-          <option value="all">Все</option>
-        </select>
-      </label>
-      <label class="search">
-        Поиск
-        <input id="searchInput" type="text" placeholder="Например: Банк, Школа, IT">
-      </label>
-    </section>
-
-    <section>
-      <div class="results-head">
-        <h2>Доступные места</h2>
-        <p id="resultsCount">0 предложений</p>
+      <div class="container">
+        <p class="hero__badge">Национальное достояние</p>
+        <h1>Кок Бору — Спорт Мужественных</h1>
+        <p class="hero__text">
+          Древняя конная игра кочевников, ставшая символом силы, ловкости и единства кыргызского народа.
+          Добро пожаловать на официальный портал, посвященный Улак Тартышу.
+        </p>
+        <div class="hero__actions">
+          <a href="history.html" class="btn">Узнать больше</a>
+          <a href="rules.html" class="btn btn--outline">Правила игры</a>
+        </div>
       </div>
-      <div id="internshipsList" class="cards"></div>
-      <p id="emptyState" class="empty hidden">По вашему запросу ничего не найдено.</p>
+    </section>
+
+    <section class="features container">
+      <div class="grid">
+        <div class="card">
+          <h3>Наследие ЮНЕСКО</h3>
+          <p>В 2017 году Кок Бору был включен в Репрезентативный список нематериального культурного наследия человечества ЮНЕСКО.</p>
+        </div>
+        <div class="card">
+          <h3>Всемирные игры кочевников</h3>
+          <p>Кыргызстан — многократный чемпион и родина крупнейших международных турниров по Кок Бору.</p>
+        </div>
+        <div class="card">
+          <h3>Развитие спорта</h3>
+          <p>Сегодня Кок Бору — это профессиональные лиги, современные стадионы (ипподромы) и тысячи верных болельщиков.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="news container">
+      <h2>Последние новости</h2>
+      <div class="grid">
+        <article class="card news-card">
+          <div class="news-date">15 мая 2024</div>
+          <h3>Подготовка к Кубку Президента</h3>
+          <p>Лучшие команды страны начинают сборы перед главным турниром сезона, который пройдет в Бишкеке.</p>
+        </article>
+        <article class="card news-card">
+          <div class="news-date">10 мая 2024</div>
+          <h3>Новые правила безопасности</h3>
+          <p>Федерация утвердила обновленные требования к защитной экипировке игроков и лошадей.</p>
+        </article>
+      </div>
     </section>
   </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Федерация Кок Бору Кыргызской Республики. Все права защищены.</p>
+    </div>
+  </footer>
 
   <script src="app.js"></script>
 </body>
