@@ -1,84 +1,120 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Контакты — Официальный сайт Кок Бору</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Кыргызский Футбольный Союз</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .btn-submit {
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 700;
+        }
+        .btn-submit:hover {
+            background: var(--secondary);
+        }
+    </style>
 </head>
 <body>
-  <header class="header">
-    <div class="container">
-      <nav class="nav">
-        <a href="index.html" class="logo">КОК БОРУ</a>
-        <ul class="nav-list">
-          <li><a href="index.html">Главная</a></li>
-          <li><a href="history.html">История</a></li>
-          <li><a href="rules.html">Правила</a></li>
-          <li><a href="teams.html">Команды</a></li>
-          <li><a href="contacts.html">Контакты</a></li>
-        </ul>
-      </nav>
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-contact">
+                <span><i class="fas fa-phone"></i> +996 (312) 54 19 41</span>
+            </div>
+            <div class="top-links"><a href="index.html">Главная</a></div>
+        </div>
     </div>
-  </header>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://manas.edu.kg/images/logo50.png" alt="Logo">
+                <span>КФС</span>
+            </a>
+            <nav>
+                <ul class="nav-main">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="about.html" class="nav-link">О Союзе</a></li>
+                    <li><a href="teams.html" class="nav-link">Сборные</a></li>
+                    <li><a href="leagues.html" class="nav-link">Соревнования</a></li>
+                    <li><a href="news.html" class="nav-link">Новости</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-  <main class="page container">
-    <section class="content-section">
-      <h1>Контактная информация</h1>
-      <p class="lead">Свяжитесь с Федерацией Кок Бору Кыргызской Республики по любым вопросам.</p>
-
-      <div class="contact-grid grid">
-        <div class="card contact-card">
-          <h3>Адрес</h3>
-          <p>Кыргызская Республика, г. Бишкек, ул. Ипподромная, 1 (Ипподром «Ак-Кула»)</p>
+    <main class="container" style="padding: 40px 20px;">
+        <div class="section-title">
+            <h2>Контакты</h2>
         </div>
 
-        <div class="card contact-card">
-          <h3>Телефон</h3>
-          <p><a href="tel:+996312123456">+996 (312) 12-34-56</a></p>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Адрес</h3>
+                <p>Кыргызская Республика, г. Бишкек, ул. Медерова 1б</p>
+
+                <h3>Телефон</h3>
+                <p>+996 (312) 54 19 41</p>
+
+                <h3>Email</h3>
+                <p>info@kfu.kg</p>
+
+                <h3>Время работы</h3>
+                <p>Пн - Пт: 09:00 - 18:00</p>
+            </div>
+
+            <div class="contact-form">
+                <h3>Напишите нам</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Ваш Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Отправить</button>
+                </form>
+            </div>
         </div>
+    </main>
 
-        <div class="card contact-card">
-          <h3>E-mail</h3>
-          <p><a href="mailto:info@kokboru.kg">info@kokboru.kg</a></p>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Кыргызский Футбольный Союз</p>
         </div>
-
-        <div class="card contact-card">
-          <h3>Пресс-служба</h3>
-          <p><a href="mailto:press@kokboru.kg">press@kokboru.kg</a></p>
-        </div>
-      </div>
-
-      <div class="contact-form-section card">
-        <h2>Напишите нам</h2>
-        <form id="contactForm">
-          <div class="form-group">
-            <label for="name">Ваше имя</label>
-            <input type="text" id="name" name="name" required>
-          </div>
-          <div class="form-group">
-            <label for="email">Ваш E-mail</label>
-            <input type="email" id="email" name="email" required>
-          </div>
-          <div class="form-group">
-            <label for="message">Сообщение</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-          </div>
-          <button type="submit" class="btn">Отправить</button>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2024 Федерация Кок Бору Кыргызской Республики. Все права защищены.</p>
-    </div>
-  </footer>
-
-  <script src="app.js"></script>
+    </footer>
+    <script src="app.js"></script>
 </body>
 </html>
