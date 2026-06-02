@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Соревнования — Кыргызский Футбольный Союз</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-contact">
+                <span><i class="fas fa-phone"></i> +996 (312) 54 19 41</span>
+            </div>
+            <div class="top-links"><a href="index.html">Главная</a></div>
+        </div>
+    </div>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://manas.edu.kg/images/logo50.png" alt="Logo">
+                <span>КФС</span>
+            </a>
+            <nav>
+                <ul class="nav-main">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="about.html" class="nav-link">О Союзе</a></li>
+                    <li><a href="teams.html" class="nav-link">Сборные</a></li>
+                    <li><a href="leagues.html" class="nav-link">Соревнования</a></li>
+                    <li><a href="news.html" class="nav-link">Новости</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 40px 20px;">
+        <section>
+            <div class="section-title">
+                <h2>Кыргызская Премьер-Лига</h2>
+            </div>
+            <p>Высший дивизион кыргызского футбола.</p>
+
+            <div id="standings-table-container">
+                <!-- Dynamic Standings loaded via app.js -->
+                <p>Загрузка таблицы...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Кыргызский Футбольный Союз</p>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

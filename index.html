@@ -1,86 +1,188 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Кок Бору — Официальный сайт национального спорта Кыргызстана</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кыргызский Футбольный Союз — Официальный сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container">
-      <nav class="nav">
-        <a href="index.html" class="logo">КОК БОРУ</a>
-        <ul class="nav-list">
-          <li><a href="index.html">Главная</a></li>
-          <li><a href="history.html">История</a></li>
-          <li><a href="rules.html">Правила</a></li>
-          <li><a href="teams.html">Команды</a></li>
-          <li><a href="contacts.html">Контакты</a></li>
-        </ul>
-      </nav>
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-contact">
+                <span><i class="fas fa-phone"></i> +996 (312) 54 19 41</span>
+                <span style="margin-left: 20px;"><i class="fas fa-envelope"></i> info@kfu.kg</span>
+            </div>
+            <div class="top-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#">RU</a>
+                <a href="#">KG</a>
+                <a href="#">EN</a>
+            </div>
+        </div>
     </div>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <p class="hero__badge">Национальное достояние</p>
-        <h1>Кок Бору — Спорт Мужественных</h1>
-        <p class="hero__text">
-          Древняя конная игра кочевников, ставшая символом силы, ловкости и единства кыргызского народа.
-          Добро пожаловать на официальный портал, посвященный Улак Тартышу.
-        </p>
-        <div class="hero__actions">
-          <a href="history.html" class="btn">Узнать больше</a>
-          <a href="rules.html" class="btn btn--outline">Правила игры</a>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://kfu.kg/images/logo.png" alt="KFU Logo" onerror="this.src='https://manas.edu.kg/images/logo50.png'">
+                <span>КФС</span>
+            </a>
+            <nav>
+                <ul class="nav-main">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">О Союзе</a>
+                        <ul class="dropdown">
+                            <li><a href="about.html">История</a></li>
+                            <li><a href="about.html#management">Руководство</a></li>
+                            <li><a href="about.html#docs">Документы</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teams.html" class="nav-link">Сборные</a>
+                        <ul class="dropdown">
+                            <li><a href="teams.html">Национальная сборная</a></li>
+                            <li><a href="teams.html#u23">U-23</a></li>
+                            <li><a href="teams.html#women">Женская сборная</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="leagues.html" class="nav-link">Соревнования</a>
+                        <ul class="dropdown">
+                            <li><a href="leagues.html">Премьер-Лига</a></li>
+                            <li><a href="leagues.html#cup">Кубок КР</a></li>
+                            <li><a href="leagues.html#youth">Молодежное первенство</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="news.html" class="nav-link">Новости</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contacts.html" class="nav-link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
         </div>
-      </div>
-    </section>
+    </header>
 
-    <section class="features container">
-      <div class="grid">
-        <div class="card">
-          <h3>Наследие ЮНЕСКО</h3>
-          <p>В 2017 году Кок Бору был включен в Репрезентативный список нематериального культурного наследия человечества ЮНЕСКО.</p>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Футбол — Наша Страсть</h1>
+                    <p>Развиваем футбол в Кыргызской Республике с 1992 года. Вместе к новым победам!</p>
+                    <a href="news.html" class="nav-link" style="background: var(--secondary); color: white; display: inline-block; padding: 10px 30px; margin-top: 20px;">Подробнее</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="quick-links">
+                <a href="leagues.html" class="link-card">
+                    <i class="fas fa-trophy"></i>
+                    Турнирные таблицы
+                </a>
+                <a href="teams.html" class="link-card">
+                    <i class="fas fa-users"></i>
+                    Состав сборной
+                </a>
+                <a href="contacts.html" class="link-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    Календарь игр
+                </a>
+                <a href="about.html" class="link-card">
+                    <i class="fas fa-info-circle"></i>
+                    Билеты
+                </a>
+                <a href="news.html" class="link-card">
+                    <i class="fas fa-video"></i>
+                    Медиа-центр
+                </a>
+            </div>
+
+            <section class="news-section" style="margin-bottom: 60px;">
+                <div class="section-title">
+                    <h2>Новости футбола</h2>
+                    <a href="news.html">Все новости <i class="fas fa-chevron-right"></i></a>
+                </div>
+                <div id="news-grid" class="grid-3">
+                    <!-- Dynamic News -->
+                </div>
+            </section>
+
+            <div class="grid-3" style="grid-template-columns: 2fr 1fr; margin-bottom: 60px;">
+                <section>
+                    <div class="section-title">
+                        <h2>Объявления</h2>
+                    </div>
+                    <div id="announcements-list">
+                        <!-- Dynamic Announcements -->
+                    </div>
+                </section>
+                <section>
+                    <div class="section-title">
+                        <h2>КПЛ Standings</h2>
+                    </div>
+                    <div id="standings-table-container">
+                        <!-- Dynamic Standings -->
+                    </div>
+                </section>
+            </div>
         </div>
-        <div class="card">
-          <h3>Всемирные игры кочевников</h3>
-          <p>Кыргызстан — многократный чемпион и родина крупнейших международных турниров по Кок Бору.</p>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>О КФС</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">История</a></li>
+                        <li><a href="about.html">Миссия и Видение</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Сборные</h4>
+                    <ul class="footer-links">
+                        <li><a href="teams.html">Национальная сборная</a></li>
+                        <li><a href="teams.html">Молодежная сборная</a></li>
+                        <li><a href="teams.html">Женская сборная</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Ресурсы</h4>
+                    <ul class="footer-links">
+                        <li><a href="news.html">Новости</a></li>
+                        <li><a href="leagues.html">Турниры</a></li>
+                        <li><a href="#">Фотогалерея</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <p style="font-size: 0.9rem; color: rgba(255,255,255,0.7);">
+                        г. Бишкек, ул. Медерова 1б<br>
+                        Тел: +996 (312) 54 19 41<br>
+                        Email: info@kfu.kg
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Кыргызский Футбольный Союз. Все права защищены. Дизайн в стиле KTMU.</p>
+            </div>
         </div>
-        <div class="card">
-          <h3>Развитие спорта</h3>
-          <p>Сегодня Кок Бору — это профессиональные лиги, современные стадионы (ипподромы) и тысячи верных болельщиков.</p>
-        </div>
-      </div>
-    </section>
+    </footer>
 
-    <section class="news container">
-      <h2>Последние новости</h2>
-      <div class="grid">
-        <article class="card news-card">
-          <div class="news-date">15 мая 2024</div>
-          <h3>Подготовка к Кубку Президента</h3>
-          <p>Лучшие команды страны начинают сборы перед главным турниром сезона, который пройдет в Бишкеке.</p>
-        </article>
-        <article class="card news-card">
-          <div class="news-date">10 мая 2024</div>
-          <h3>Новые правила безопасности</h3>
-          <p>Федерация утвердила обновленные требования к защитной экипировке игроков и лошадей.</p>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2024 Федерация Кок Бору Кыргызской Республики. Все права защищены.</p>
-    </div>
-  </footer>
-
-  <script src="app.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
